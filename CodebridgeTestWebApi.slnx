@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CodebridgeTestWebApi.Tests/CodebridgeTestWebApi.Tests.csproj" />
+  <Project Path="CodebridgeTestWebApi/CodebridgeTestWebApi.csproj" />
+</Solution>
